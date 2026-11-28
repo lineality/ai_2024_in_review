@@ -6967,3 +6967,9 @@ https://www.youtube.com/watch?v=B9WC1plxlKQ
 
 
 Hypothesizing (speculatively, but feasibly) that internet+mobile devices are evolving into low-cost mass produced drone-warfare: 'everyone can afford an online mobile device (in 1996 peace-land)' becomes 'everyone can afford drone warfare hardware' in the 2020's where the man-o-sphere and [absurd] militant extremist propaganda are the preferred 'exciting new online content!' [from pizza-gate-q-anon to Russia protecting Europe from Jewish-Nazis by (Russia) turning French grocery fridges into ovens and bombing hospitals and school-book warehouses (and broad human safari)].
+
+---
+
+https://www.economist.com/weeklyedition/2026-11-28
+
+https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact
