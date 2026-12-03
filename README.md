@@ -6970,6 +6970,31 @@ Hypothesizing (speculatively, but feasibly) that internet+mobile devices are evo
 
 ---
 
+
 https://www.economist.com/weeklyedition/2026-11-28
 
-https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact
+
+https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact 
+
+
+https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo
+
+
+(This contains some useful points but is overwhelmingly hollow entertainment (high brow clickbait... or striving to be high brow) and full of absurd 'drama in search of an audience'. It perhaps is a good companion to the dramatic image of chess and AI in Ridley Scott's PKD adaptation.)
+https://www.economist.com/by-invitation/2026/11/24/ai-will-inspire-a-golden-age-of-mathematics
+
+
+https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think
+
+
+---
+"some massive unreadable travesty of ‘slop’"
+
+
+https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge 
+
+
+Notably clear:
+```
+It could take mathematicians months, or even years, to figure out what those ingredients are, and how they fit together. Researchers are already busy simplifying the Lean proof. OpenAI’s proof of quasi-Riemann was accompanied by a 199-page AI-generated paper, explaining the model’s working in language and equations. While researchers have expressed frustration with AI’s ability to explain its arguments, such a document is more accessible than a mountain of Lean code. Dr Alpöge, however, has opted not to release Claude’s natural language description of its Riemann hypothesis proof. Citing a document length of more than a quarter of a million pages, Dr Alpöge deemed it “inappropriate to attempt to post some massive unreadable travesty of ‘slop’”.
+```
