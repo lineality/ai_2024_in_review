@@ -6237,32 +6237,30 @@ With the barrier to entry falling, and more people around the world wanting and 
 
 Coming back to the classic 'photo-shop' example: has the existence of adobe and other image-editing-tool-suites lead to lower demand for skills involved in using those tools around the world? I do not think so. 
 
-...
+---
 
 Fantasy and Entertainment: pros and cons
 
-...
+---
 
 https://www.economist.com/middle-east-and-africa/2026/09/28/artificial-intelligence-is-coming-for-israels-voters
 
-
-...
+---
 
 https://www.economist.com/insider/inside-geopolitics/can-trump-and-xi-co-operate-to-avert-disaster 
 interesting note on language and concepts:
 'security' vs. 'stability'
 
-...
+---
 
 Francis Desouza
 testing models (scaleai?)
 
-
-...
+---
 
 https://en.wikipedia.org/wiki/Conway%27s_law
 
-...
+---
 
 https://www.economist.com/business/2026/09/23/agent-of-whom 
 
@@ -6344,20 +6342,21 @@ https://www.amazon.com/Knowledge-Management-Organizational-Technological-Dimensi
 
 https://www.economist.com/business/2026/10/06/china-wants-to-get-inside-your-head 
 
-...
+---
+
 Recorded on Oct 6th · 28 min 2026
 Joshi says that US military not using Grok, Anthropic cut out
 https://www.economist.com/insider/inside-defence/britains-top-military-officer-on-stepping-up-in-europe 
 - "systems thinking" at end
 
-..
+---
 
 Cost of Compute, and vm compute:
 https://www.youtube.com/watch?v=o4-29oLHU8E
 
 Francis Newton (Tittle Capital Management) 2026.10, sounds right.
 
-...
+---
 
 Note: 
 A notable absence of news or commentary on 'the Bun Re-Write':
@@ -6781,9 +6780,7 @@ History of STEM, computer science, etc., and looking at the continued role of bi
 
 If you have not read this far, you have my sympathies and apologies. I wish you be best of luck. If you are interested in speaking further about these wonderful life-shaping topics, I would be happy to sign an NDA and discuss at a time that suits you. I am also available as an advisor as well as a direct team member.
 
-
 ---
-
 
 "Tech Bro Midlife-Crisis"[PK]
 Bubble Trouble: Are We in an AI bubble or not? - Paul Krugman
@@ -6810,8 +6807,8 @@ https://app.dealroom.co/news/note/tokyo-ai-startup-akari-takes-stake-in-akita-mo
 
 Manufacturing
 
-
 ---
+
 Bloomberg:
 
 Devon Ackerman (LevelBlue forensics; formerly FBI)
@@ -6830,7 +6827,6 @@ e.g.
 not 'is it a bubble' but
 
 "We don't want the bubble to pop too soon."
-
 
 ---
 
@@ -6968,6 +6964,7 @@ https://www.youtube.com/watch?v=B9WC1plxlKQ
 
 Hypothesizing (speculatively, but feasibly) that internet+mobile devices are evolving into low-cost mass produced drone-warfare: 'everyone can afford an online mobile device (in 1996 peace-land)' becomes 'everyone can afford drone warfare hardware' in the 2020's where the man-o-sphere and [absurd] militant extremist propaganda are the preferred 'exciting new online content!' [from pizza-gate-q-anon to Russia protecting Europe from Jewish-Nazis by (Russia) turning French grocery fridges into ovens and bombing hospitals and school-book warehouses (and broad human safari)].
 
+
 ---
 
 
@@ -6998,3 +6995,22 @@ Notably clear:
 ```
 It could take mathematicians months, or even years, to figure out what those ingredients are, and how they fit together. Researchers are already busy simplifying the Lean proof. OpenAI’s proof of quasi-Riemann was accompanied by a 199-page AI-generated paper, explaining the model’s working in language and equations. While researchers have expressed frustration with AI’s ability to explain its arguments, such a document is more accessible than a mountain of Lean code. Dr Alpöge, however, has opted not to release Claude’s natural language description of its Riemann hypothesis proof. Citing a document length of more than a quarter of a million pages, Dr Alpöge deemed it “inappropriate to attempt to post some massive unreadable travesty of ‘slop’”.
 ```
+
+
+Notably Unclear: 17m lines for the Riemann hypothesis?
+```
+The proof came on November 20th from Levent Alpöge, a mathematician at Anthropic, an AI firm, who has already played a role in some of the high-profile AI-enabled maths results of recent months. He had worked with his company’s AI model, Claude, to produce 17m lines of code in Lean, a programming language used by researchers to check the logical consistency of proofs.
+```
+
+---
+
+https://www.economist.com/weeklyedition/2026-12-05
+
+https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war
+
+(asia geo-politics)
+https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion
+
+https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country
+
+---
