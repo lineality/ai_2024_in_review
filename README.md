@@ -7002,15 +7002,21 @@ Notably Unclear: 17m lines for the Riemann hypothesis?
 The proof came on November 20th from Levent Alpöge, a mathematician at Anthropic, an AI firm, who has already played a role in some of the high-profile AI-enabled maths results of recent months. He had worked with his company’s AI model, Claude, to produce 17m lines of code in Lean, a programming language used by researchers to check the logical consistency of proofs.
 ```
 
+
 ---
+
 
 https://www.economist.com/weeklyedition/2026-12-05
 
+
 https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war
 
-(asia geo-politics)
+
+(asian geo-politics)
 https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion
 
+
 https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country
+
 
 ---
