@@ -7018,5 +7018,7 @@ https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion
 
 https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country
 
-
 ---
+
+A rare, well-written, economist-article:
+https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield
