@@ -7022,3 +7022,24 @@ https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to
 
 A rare, well-written, economist-article:
 https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield
+---
+https://www.economist.com/weeklyedition/2026-12-05
+
+
+https://www.economist.com/science-and-technology/2026/12/01/artificial-intelligence-is-coming-for-cryptography 
+
+
+https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier
+
+
+
+
+https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab
+
+
+https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession
+
+
+https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers
+
+---
