@@ -7062,3 +7062,5 @@ Interesting article on many factors over time:
 https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia
 
 ---
+
+https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy
