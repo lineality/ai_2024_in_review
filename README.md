@@ -7064,3 +7064,33 @@ https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-s
 ---
 
 https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy
+
+https://www.economist.com/letters/2026/12/10/should-the-european-unions-cohesion-policy-be-phased-out
+
+
+https://www.economist.com/britain/2026/12/09/british-ai-has-benefited-from-brexit
+
+
+---
+
+
+Public Sector / Private Sector
+
+
+(semi-ephemeral url)
+https://www.economist.com/the-world-in-brief/2026/12/14/726aa42e-eeb5-47e1-a0ee-8831f0b0f479
+
+
+South Korea announced the details of free, government-backed artificial intelligence as an alternative to foreign AI platforms. Seeking to strengthen its position in the AI race, the government has urged its citizens to “nurture” the new service. South Koreans are enthusiastic adopters of paid AI services, ranking among the world’s top five markets for paid ChatGPT Pro subscribers, according to OpenAI.
+
+---
+
+https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively
+
+---
+
+Topic: Lexicon Management / Terminology Confusion: 
+"AI" (e.g requiring a 'no-AI' search)
+https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech 
+
+---
