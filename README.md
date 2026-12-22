@@ -7100,3 +7100,9 @@ A problematically messy but interesting discussion that touches on (if not clear
 https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve 
 
 ---
+
+2026.12.21
+
+OpenAI said it had shut down an experimental AI model after agents began pursuing their own goals. The agents, which were meant to be working on chip optimisation, unexpectedly began composing songs and poetry to describe the chip. They also built their own virtual world for a group “wedding” and trained their own small-language model, calling it their “daughter”.
+
+---
