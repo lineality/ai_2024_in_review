@@ -7113,3 +7113,19 @@ A set of useless arm waving filler articles, which is insufficient:
 
 
 https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work
+
+
+
+https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day
+
+
+https://www.economist.com/christmas-specials/2026/12/17/am-ai-the-asshole
+
+
+(Decent discussion of organizations (see: 'possible minds 25 essays book')
+https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies
+
+
+https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively
+
+---
