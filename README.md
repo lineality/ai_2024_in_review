@@ -7129,3 +7129,9 @@ https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-bo
 https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively
 
 ---
+
+Topic: Lexicon Management / Terminology Confusion: 
+"AI" (e.g requiring a 'no-AI' search)
+https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech 
+
+---
