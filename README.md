@@ -7135,3 +7135,9 @@ Topic: Lexicon Management / Terminology Confusion:
 https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech 
 
 ---
+
+---
+
+
+A problematically messy but interesting discussion that touches on (if not clearly) many interesting topics. (E.g. a persistent problematic lack of clarity is sudden vacillation between mature-immature tech, and full-autonomy vs. human(in-loop) assistance). Notable themes include generative-model-fragility, 'eval' evaluation testing, full-stack architectures, tool-use, and structured/code output (code for task vs. jump to solution of task (yes, these are items I have advocated-for for years; there are various other interesting topics too).
+https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve
