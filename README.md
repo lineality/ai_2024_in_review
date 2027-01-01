@@ -7141,3 +7141,14 @@ https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loa
 
 A problematically messy but interesting discussion that touches on (if not clearly) many interesting topics. (E.g. a persistent problematic lack of clarity is sudden vacillation between mature-immature tech, and full-autonomy vs. human(in-loop) assistance). Notable themes include generative-model-fragility, 'eval' evaluation testing, full-stack architectures, tool-use, and structured/code output (code for task vs. jump to solution of task (yes, these are items I have advocated-for for years; there are various other interesting topics too).
 https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve
+
+---
+
+
+2026.12.21
+
+
+OpenAI said it had shut down an experimental AI model after agents began pursuing their own goals. The agents, which were meant to be working on chip optimisation, unexpectedly began composing songs and poetry to describe the chip. They also built their own virtual world for a group “wedding” and trained their own small-language model, calling it their “daughter”.
+
+
+---
